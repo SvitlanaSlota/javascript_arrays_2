@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping_list_advanced</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Shopping List Manager</h1>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>Current Shopping List:</h2>
+      <div id="shopping-list-output"></div>
+    </div>
+    <div class="card report-section">
+      <h2>Financial Reports</h2>
+      <p><strong>Total Cost of All Items:</strong> <span id="total-cost-all"></span></p>
+      <p><strong>Cost of Purchased Items:</strong> <span id="total-cost-purchased"></span></p>
+      <p><strong>Cost of Remaining Items:</strong> <span id="total-cost-remaining"></span></p>
+    </div>
+    <div class="card action-section">
+      <h2>Sort by Sum:</h2>
+      <button onclick="displaySortedList('ASC')">Sort: Low to High Sum</button>
+      <button onclick="displaySortedList('DESC')">Sort: High to Low Sum</button>
+    </div>
+    <p id="message-output"></p>
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
